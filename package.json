@@ -14,7 +14,8 @@
     "test:backend": "mo-test",
     "format": "prettier --write \"src/**/*.{json,js,jsx,ts,tsx,css,scss}\" \"backend/**/*.mo\"",
     "sources": "mops sources",
-    "postinstall": "mops install"
+    "postinstall": "mops install",
+    "dev": "vite"
   },
   "dependencies": {
     "@ic-reactor/react": "^1.14.6",
